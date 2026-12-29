@@ -5,7 +5,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 base = Path(__file__).resolve().parent
 src = base / 'extension'
-archive = base / 'twitch-reborn.zip'
+archive = base / 'stream-reborn.zip'
 manifest = json.loads((src / 'manifest.json').read_text(encoding='utf-8'))
 assert manifest['manifest_version'] == 3
 assert manifest['permissions'] == ['storage'] and 'host_permissions' not in manifest

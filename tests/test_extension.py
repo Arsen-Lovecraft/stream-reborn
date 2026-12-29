@@ -44,7 +44,10 @@ def settle(p):
 def check_language(popup, lang):
     manifest = popup.evaluate('chrome.runtime.getManifest()')
     check(popup.locator('html').get_attribute('lang') == lang, 'first launch language')
-    check(manifest['action']['default_title'].endswith(popup.locator('#motto').text_content()), 'localized title')
+    check(manifest['name'] == popup.title() == 'Stream Reborn', 'manifest and popup name')
+    check(popup.locator('h1').text_content() == manifest['name'], 'visible brand')
+    check(manifest['action']['default_icon'] == manifest['icons'], 'toolbar and extension icons match')
+    check(manifest['action']['default_title'] == manifest['name'] + ' — ' + popup.locator('#motto').text_content(), 'localized title')
     check(manifest['description'].startswith('Скрывает' if lang == 'ru' else 'Hide viewer'), 'localized description')
     check(popup.evaluate("chrome.storage.local.get('language')") == {}, 'no implicit language override')
 
@@ -112,7 +115,7 @@ def main():
         visible(p,True,'gameN')
         visible(p,False,'sideN')
         check(ids(p,'vod')==['v1','v2'], 'recording order untouched')
-        check(popup.title()=='twitch reborn' and popup.locator('#motto').inner_text().lower()=='люди важнее цифр', 'branding')
+        check(popup.locator('#motto').inner_text().lower()=='люди важнее цифр', 'Russian motto')
         check(popup.locator('#slogan').inner_text().startswith('Люблю твич,'), 'Russian slogan')
         popup.locator('#language').click()
         check(popup.locator('#slogan').inner_text().startswith('I love Twitch,'), 'English slogan')

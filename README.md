@@ -2,20 +2,20 @@
   <strong>English</strong> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a>
 </p>
 
-![twitch reborn — People matter more than numbers](docs/images/banner-en.jpg)
+![Stream Reborn — People matter more than numbers](docs/images/banner-en.jpg)
 
 <p align="center">
-  <a href="https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest/download/twitch-reborn.zip"><img src="docs/images/download-en.svg" alt="Download twitch-reborn.zip" width="246" height="46"></a>
+  <a href="https://github.com/Arsen-Lovecraft/stream-reborn/releases/latest/download/stream-reborn.zip"><img src="docs/images/download-en.svg" alt="Download stream-reborn.zip" width="246" height="46"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest">Latest release</a> ·
+  <a href="https://github.com/Arsen-Lovecraft/stream-reborn/releases/latest">Latest release</a> ·
   <a href="#installation">Installation</a> ·
   <a href="LICENSE">MIT license</a> ·
-  <a href="https://github.com/Arsen-Lovecraft/twitch-reborn/issues/new/choose">Report a bug</a>
+  <a href="https://github.com/Arsen-Lovecraft/stream-reborn/issues/new/choose">Report a bug</a>
 </p>
 
-**twitch reborn** is a Chrome extension that hides live viewer counts on Twitch. Pick a stream by its title, game or preview. Sort by channel name or shuffle the list to give a small channel a chance to appear first.
+**Stream Reborn** is a Chrome extension that hides live viewer counts on Twitch. Pick a stream by its title, game or preview. Sort by channel name or shuffle the list to give a small channel a chance to appear first.
 
 ![The same channels before and after the extension sorts live channels by name and replaces counts with LIVE](docs/images/sidebar-en.png)
 
@@ -25,24 +25,24 @@
 
 You’ll need **Chrome 133 or later on desktop**. The download is ready to use.
 
-1. [Download **twitch-reborn.zip**](https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest/download/twitch-reborn.zip). Extract it into a folder you can leave in place.
+1. [Download **stream-reborn.zip**](https://github.com/Arsen-Lovecraft/stream-reborn/releases/latest/download/stream-reborn.zip). Extract it into a folder you can leave in place.
 2. Type `chrome://extensions` in the address bar and enable **Developer mode**.
 3. Click **Load unpacked** and select the folder containing `manifest.json`.
-4. Refresh your Twitch tabs. Pin the red **TR** icon in Chrome’s extensions menu.
+4. Refresh your Twitch tabs. Pin the red **SR** icon in Chrome’s extensions menu.
 
 If you downloaded **Source code (zip)**, select the `extension` subfolder.
 
 ## What changes
 
-<img src="docs/images/popup-en.png" align="right" width="300" alt="English settings for twitch reborn">
+<img src="docs/images/popup-en.png" align="right" width="300" alt="English settings for Stream Reborn">
 
 **Viewer counts.** Individual stream counts disappear from cards, the sidebar and channel pages. LIVE, uptime, follower counts, recorded video views and category totals stay visible.
 
 **Sorting.** Channels start in **A–Z** order. Choose **Shuffle** for a random order that stays stable as counts change. Live channels come first within each sidebar group.
 
-**Controls.** Open **TR** to change either setting independently. You can hide counts and keep Twitch’s usual order. The top switch restores the original interface.
+**Controls.** Open **SR** to change either setting independently. You can hide counts and keep Twitch’s usual order. The top switch restores the original interface.
 
-**Language.** The menu opens in English unless Chrome is in Russian. Your language choice in **TR** overrides this default.
+**Language.** The menu opens in English unless Chrome is in Russian. Your language choice in **SR** overrides this default.
 
 **Previews.** Chrome gets a head start on nearby thumbnails as you scroll. Loading ahead may use additional bandwidth.
 
@@ -50,9 +50,9 @@ If you downloaded **Source code (zip)**, select the `extension` subfolder.
 
 ## Updates and support
 
-To update, extract the [latest release](https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest) into the same folder, click **Reload** in `chrome://extensions` and refresh Twitch. If you remove the extension, refresh any existing tabs.
+To update, extract the [latest release](https://github.com/Arsen-Lovecraft/stream-reborn/releases/latest) into the same folder, click **Reload** in `chrome://extensions` and refresh Twitch. If you remove the extension, refresh any existing tabs.
 
-If a count slips through, [open an issue](https://github.com/Arsen-Lovecraft/twitch-reborn/issues/new/choose) with your browser version, Twitch language and the page type. Crop out any personal information.
+If a count slips through, [open an issue](https://github.com/Arsen-Lovecraft/stream-reborn/issues/new/choose) with your browser version, Twitch language and the page type. Crop out any personal information.
 
 [Chrome installation guide](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked) · [Build and tests](docs/DEVELOPMENT.md) · [Privacy](PRIVACY.md#english)
 

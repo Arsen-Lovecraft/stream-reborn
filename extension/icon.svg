@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
   <circle cx="64" cy="64" r="63" fill="#bf3021"/>
-  <path fill="#fff9e8" fill-rule="evenodd" d="M16 33H59V47H45V96H29V47H16Z
-    M63 33H86C113 33 115 63 101 71L112 96H94L84 75H79V96H63Z
-    M79 46V62H85C96 62 96 46 85 46Z"/>
+  <path fill="#fff9e8" d="M59 51H44C44 46 42 44 38 44C34 44 32 46 32 49
+    C32 59 60 56 60 77C60 90 52 97 38 97C24 97 16 90 16 76H31
+    C31 81 33 84 38 84C42 84 44 82 44 79C44 68 17 72 17 50
+    C17 39 25 31 38 31C52 31 59 38 59 51Z"/>
+  <path fill="#fff9e8" fill-rule="evenodd" d="M66 32H89C114 32 117 62 103 71L113 96H96L87 75H81V96H66Z
+    M81 45V62H87C98 62 98 45 87 45Z"/>
 </svg>

@@ -14,12 +14,12 @@ Load [extension](../extension) directly into Chrome for development. The optiona
 python -B package.py
 ```
 
-Скрипт собирает `twitch-reborn.zip` из файлов расширения и [лицензии MIT](../LICENSE), затем сверяет каждый файл с оригиналом. В архиве `manifest.json` и `LICENSE` лежат в корне.
+Скрипт собирает `stream-reborn.zip` из файлов расширения и [лицензии MIT](../LICENSE), затем сверяет каждый файл с оригиналом. В архиве `manifest.json` и `LICENSE` лежат в корне.
 
 Для проверки SHA-256 скачанного архива сравни результат с контрольной суммой в описании соответствующего релиза.
 
 ```powershell
-Get-FileHash -LiteralPath .\twitch-reborn.zip -Algorithm SHA256
+Get-FileHash -LiteralPath .\stream-reborn.zip -Algorithm SHA256
 ```
 
 ## Offline tests · Локальные тесты

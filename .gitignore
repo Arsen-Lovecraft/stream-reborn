@@ -1,6 +1,6 @@
 # Release files are attached to a GitHub Release.
-/twitch-reborn.zip
-/twitch-reborn.zip.sha256
+/stream-reborn.zip
+/stream-reborn.zip.sha256
 *.log
 .env
 .env.*

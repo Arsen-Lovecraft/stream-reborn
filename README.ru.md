@@ -2,20 +2,20 @@
   <a href="README.md">English</a> &nbsp;·&nbsp; <strong>Русский</strong>
 </p>
 
-![twitch reborn — Люди важнее цифр](docs/images/banner.jpg)
+![Stream Reborn — Люди важнее цифр](docs/images/banner.jpg)
 
 <p align="center">
-  <a href="https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest/download/twitch-reborn.zip"><img src="docs/images/download-ru.svg" alt="Скачать twitch-reborn.zip" width="246" height="46"></a>
+  <a href="https://github.com/Arsen-Lovecraft/stream-reborn/releases/latest/download/stream-reborn.zip"><img src="docs/images/download-ru.svg" alt="Скачать stream-reborn.zip" width="246" height="46"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest">Последний релиз</a> ·
+  <a href="https://github.com/Arsen-Lovecraft/stream-reborn/releases/latest">Последний релиз</a> ·
   <a href="#установка">Установка</a> ·
   <a href="LICENSE">Лицензия MIT</a> ·
-  <a href="https://github.com/Arsen-Lovecraft/twitch-reborn/issues/new/choose">Сообщить об ошибке</a>
+  <a href="https://github.com/Arsen-Lovecraft/stream-reborn/issues/new/choose">Сообщить об ошибке</a>
 </p>
 
-**twitch reborn** скрывает число зрителей отдельных стримов в Chrome. Когда открываешь каталог Twitch, легче выбрать эфир по названию, игре или превью. Канал с двенадцатью зрителями может оказаться первым в списке.
+**Stream Reborn** скрывает число зрителей отдельных стримов в Chrome. Когда открываешь каталог Twitch, легче выбрать эфир по названию, игре или превью. Канал с двенадцатью зрителями может оказаться первым в списке.
 
 ![Слева каналы с числом зрителей. Справа те же каналы по алфавиту с меткой LIVE](docs/images/sidebar-ru.png)
 
@@ -25,24 +25,24 @@
 
 Нужен **Google Chrome 133 или новее** на компьютере. Сборка уже готова.
 
-1. [Скачай **twitch-reborn.zip**](https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest/download/twitch-reborn.zip) и распакуй в постоянную папку. Внутри должен лежать `manifest.json`.
+1. [Скачай **stream-reborn.zip**](https://github.com/Arsen-Lovecraft/stream-reborn/releases/latest/download/stream-reborn.zip) и распакуй в постоянную папку. Внутри должен лежать `manifest.json`.
 2. Введи `chrome://extensions` в адресную строку Chrome и включи **Режим разработчика**.
 3. Нажми **Загрузить распакованное расширение** и выбери папку с `manifest.json`.
-4. Обнови открытые вкладки Twitch. В меню расширений Chrome закрепи красный значок **TR**.
+4. Обнови открытые вкладки Twitch. В меню расширений Chrome закрепи красный значок **SR**.
 
 Если скачал **Source code (zip)**, выбери вложенную папку `extension`. Chrome читает файлы из выбранной папки, поэтому оставь её на месте.
 
 ## Что изменится на Twitch
 
-<img src="docs/images/popup-ru.png" align="right" width="300" alt="Настройки twitch reborn на русском языке">
+<img src="docs/images/popup-ru.png" align="right" width="300" alt="Настройки Stream Reborn на русском языке">
 
 **Счётчики.** В карточках, боковой панели и на странице канала исчезает число зрителей. Видны статус LIVE, время эфира, фолловеры, просмотры записей и суммарный онлайн категории.
 
 **Порядок.** По умолчанию каналы идут по алфавиту. Кнопка **Перемешать** задаёт стабильный случайный порядок. В каждой группе слева сначала идут активные эфиры, затем офлайн-каналы.
 
-**Управление.** Нажми **TR**. Скрытие чисел и сортировку можно переключать отдельно. Например, оставь привычный порядок Twitch и убери только счётчики. Верхний выключатель возвращает исходный интерфейс.
+**Управление.** Нажми **SR**. Скрытие чисел и сортировку можно переключать отдельно. Например, оставь привычный порядок Twitch и убери только счётчики. Верхний выключатель возвращает исходный интерфейс.
 
-**Язык.** В русском Chrome меню открывается на русском, в остальных случаях — на английском. В меню **TR** можно выбрать язык вручную. Расширение запомнит выбор.
+**Язык.** В русском Chrome меню открывается на русском, в остальных случаях — на английском. В меню **SR** можно выбрать язык вручную. Расширение запомнит выбор.
 
 **Превью.** Расширение помогает браузеру загрузить изображения за пару экранов до появления карточек. Это может увеличить расход трафика.
 
@@ -57,9 +57,9 @@
 
 ## Обновление и помощь
 
-- **Обновить** — распакуй [новую версию](https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest) в прежнюю папку, нажми значок перезагрузки на карточке расширения в `chrome://extensions` и обнови Twitch.
-- **Вернуть обычный вид** — выключи расширение в меню **TR**. После удаления через Chrome обнови вкладки.
-- **Счётчик остался виден** — [сообщи, где он появился](https://github.com/Arsen-Lovecraft/twitch-reborn/issues/new/choose). Укажи язык Twitch и версию Chrome. Перед отправкой скриншота скрой личные данные.
+- **Обновить** — распакуй [новую версию](https://github.com/Arsen-Lovecraft/stream-reborn/releases/latest) в прежнюю папку, нажми значок перезагрузки на карточке расширения в `chrome://extensions` и обнови Twitch.
+- **Вернуть обычный вид** — выключи расширение в меню **SR**. После удаления через Chrome обнови вкладки.
+- **Счётчик остался виден** — [сообщи, где он появился](https://github.com/Arsen-Lovecraft/stream-reborn/issues/new/choose). Укажи язык Twitch и версию Chrome. Перед отправкой скриншота скрой личные данные.
 
 [Инструкция Chrome](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked) · [Сборка и тесты](docs/DEVELOPMENT.md) · [Что хранится в браузере](PRIVACY.md)
 
