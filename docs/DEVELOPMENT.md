@@ -1,6 +1,6 @@
 # Build and tests · Сборка и тесты
 
-[English README](../README.md) · [Русская инструкция](../README.ru.md)
+[English README](../README.en.md) · [Русская инструкция](../README.md)
 
 Load [extension](../extension) directly into Chrome for development. The optional ZIP build uses Python 3.11+ and its standard library. The archive includes the extension and the [MIT license](../LICENSE). To verify a download, compare the PowerShell output below with the SHA-256 on the release page.
 
