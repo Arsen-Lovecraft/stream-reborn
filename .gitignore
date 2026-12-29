@@ -1,0 +1,21 @@
+# Release files are attached to a GitHub Release.
+/twitch-reborn.zip
+/twitch-reborn.zip.sha256
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.crx
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+/tmp/
+/dist/
+/build/
+/.idea/
+/.vscode/
+Thumbs.db
+.DS_Store

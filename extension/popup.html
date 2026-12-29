@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>twitch reborn</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="settings.js"></script>
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <header>
+    <img src="barricade.svg" class="print" alt="">
+    <h1>twitch <em>reborn</em></h1>
+    <p id="motto">Люди важнее цифр</p>
+  </header>
+  <main>
+    <div class="top">
+      <label class="row"><input id="enabled" type="checkbox" role="switch" disabled><span id="status" role="status">Включено</span></label>
+      <button id="language" type="button">English</button>
+    </div>
+    <label class="row"><span id="hideLabel">Скрыть онлайн отдельных стримов</span><input id="hideCounts" type="checkbox" role="switch" disabled></label>
+    <label class="row"><span id="sortLabel">Отключить сортировку по зрителям</span><input id="disableViewerSort" type="checkbox" role="switch" disabled></label>
+    <fieldset id="order" disabled>
+      <legend id="orderLabel">Порядок карточек</legend>
+      <div class="modes">
+        <label><input name="order" type="radio" value="alpha"><span id="alpha">По алфавиту</span></label>
+        <label><input name="order" type="radio" value="random"><span id="random">Перемешать</span></label>
+      </div>
+    </fieldset>
+  </main>
+  <footer>
+    <p id="note">Порядок меняется среди загруженных карточек. Состав выдачи определяет Twitch.</p>
+    <p id="slogan">Люблю твич, но заебали все ботоводные шалавы!</p>
+  </footer>
+</body>
+</html>

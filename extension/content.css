@@ -1,0 +1,98 @@
+/* Applied before Twitch's first paint. Leave LIVE, video plays and uptime alone. */
+:root:not([data-tq-show]) :is(
+  [data-a-target="animated-channel-viewers-count"],
+  [data-a-target="channel-viewers-count"],
+  [data-a-target="channel-viewer-count"],
+  [data-a-target="viewer-count"],
+  [data-a-target="viewers-count"],
+  [data-a-target="player-viewer-count"],
+  [data-a-target="player-viewers-count"],
+  [data-a-target="stream-viewer-count"],
+  [data-a-target="preview-card-viewer-count"],
+  [data-a-target="preview-card-viewers-count"],
+  [data-a-target="stream-viewers-count"],
+  [data-a-target="video-player-viewer-count"],
+  [data-a-target="live-viewer-count"],
+  [data-a-target="directory-card-viewer-count"],
+  [data-a-target="side-nav-viewer-count"],
+  [data-target="viewer-count"],
+  [data-test-selector="viewer-count"],
+  [data-test-selector="viewers-count"],
+  [data-test-selector="stream-viewer-count"],
+  [data-test-selector="channel-viewers-count"],
+  [data-testid="viewer-count"],
+  [data-test-selector="stream-info-card-component__viewers"],
+  .channel-info-content__viewer-count, .player-viewer-count, .live-viewer-count,
+  .preview-card-viewers, .viewer-count, .viewers-count,
+  [data-tq-count]
+):not(:where(.game-card *, .directory-header-new__info *, .directory-header *,
+  [data-a-target="game-card"] *, [data-a-target="category-card"] *,
+  [data-target="directory-page__card-container"] *, a[href^="/directory/category/"] *,
+  a[href^="/directory/category/"], [class*="directoryGamesItem"] *)) {
+  display: none !important;
+}
+
+/* Use the existing icon boxes. Keep Twitch's accessible Live label and time. */
+:root:not([data-tq-off]) :is([data-live="false"],[data-status="offline"],[data-state="offline"],.side-nav-card--offline)
+  :is(.side-nav-card__live-status,[data-a-target="side-nav-live-status"]) .tw-channel-status-indicator {
+  display: none !important;
+}
+:root:not([data-tq-off]) :is(.side-nav-card__live-status,[data-a-target="side-nav-live-status"])
+  .tw-channel-status-indicator,
+:root:not([data-tq-off]) [role="presentation"]:has(+ [data-a-target="animated-channel-viewers-count"]),
+:root:not([data-tq-off]) button .tw-stat__icon:has(+ [data-a-target="tw-stat-value"][data-tq-count]) {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  width: 32px !important;
+  min-width: 32px !important;
+  height: 16px !important;
+  flex: 0 0 32px !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 4px !important;
+  background: #d20d20 !important;
+  color: #fff !important;
+  font: 800 10px/16px Arial, sans-serif !important;
+  letter-spacing: .35px !important;
+}
+:root:not([data-tq-off]) :is(.side-nav-card__live-status,[data-a-target="side-nav-live-status"])
+  .tw-channel-status-indicator::before,
+:root:not([data-tq-off]) [role="presentation"]:has(+ [data-a-target="animated-channel-viewers-count"])::before,
+:root:not([data-tq-off]) button .tw-stat__icon:has(+ [data-a-target="tw-stat-value"][data-tq-count])::before {
+  content: "LIVE" !important;
+}
+:root:not([data-tq-off]) [role="presentation"]:has(+ [data-a-target="animated-channel-viewers-count"]) > *,
+:root:not([data-tq-off]) button .tw-stat__icon:has(+ [data-a-target="tw-stat-value"][data-tq-count]) > * {
+  display: none !important;
+}
+
+/* A second, visually hidden number is exposed to screen readers in the side nav. */
+:root:not([data-tq-show]) :is(.side-nav-card__live-status, [data-a-target="side-nav-live-status"])
+  .tw-channel-status-indicator ~ div:has(> span[aria-hidden="true"] + p) {
+  display: none !important;
+}
+
+/* Twitch also sets inline order on the wrapper of each directory item. */
+[data-tq-order] {
+  order: attr(data-tq-order type(<integer>)) !important;
+}
+[data-tq-choice] {
+  display: none !important;
+}
+[data-tq-label] > * {
+  display: none !important;
+}
+[data-tq-label] {
+  font-size: 0 !important;
+}
+[data-tq-label]::before {
+  content: attr(data-tq-label);
+  font-size: 1.3rem;
+}
+[data-tq-label]::after {
+  content: "⌄";
+  font-size: 1.5rem;
+  padding-inline-start: .7rem;
+}

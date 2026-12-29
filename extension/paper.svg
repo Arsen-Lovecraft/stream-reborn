@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="470" viewBox="0 0 380 470" preserveAspectRatio="none">
+  <defs>
+    <filter id="burn" x="-25%" y="-20%" width="150%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency=".068" numOctaves="5" seed="148" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="25" xChannelSelector="B" yChannelSelector="G"/>
+    </filter>
+    <filter id="fibre"><feTurbulence type="fractalNoise" baseFrequency=".6 .46" numOctaves="4" seed="20"/></filter>
+    <radialGradient id="color" cx=".49" cy=".46" r=".7">
+      <stop stop-color="#fff5d8"/><stop offset=".69" stop-color="#f6e5bb"/>
+      <stop offset=".88" stop-color="#dcba82"/><stop offset="1" stop-color="#aa7043"/>
+    </radialGradient>
+    <path id="sheet" d="M-21 56L2 50 0 39 14 31 16 17 32 17 47 5 69 5 89-11H320L355 3 373 2 394 14 390 176 377 185 373 214 381 227 378 242 396 249 394 396 380 395 376 410 365 415 366 430 355 441 341 440 334 453 308 454 300 467 252 480 17 477 1 465-10 465-10 350 3 341 6 331 2 314-12 301Z"/>
+  </defs>
+  <rect width="380" height="470" fill="#1e1b19"/>
+  <g filter="url(#burn)" stroke-linejoin="round">
+    <use href="#sheet" stroke="#100f0e" stroke-width="16"/>
+    <use href="#sheet" stroke="#463022" stroke-width="12"/>
+    <use href="#sheet" stroke="#794023" stroke-width="9"/>
+    <use href="#sheet" stroke="#ae6327" stroke-width="6"/>
+    <use href="#sheet" fill="url(#color)" stroke="#d28a3b" stroke-width="2"/>
+    <path d="M8 32l18-13 12 2-6 7-10-3-1 9ZM362 446l-21-4 13-12 8 2-2 4 7-2Z" fill="#231812"/>
+  </g>
+  <rect width="100%" height="100%" filter="url(#fibre)" opacity=".22" style="mix-blend-mode:multiply"/>
+</svg>

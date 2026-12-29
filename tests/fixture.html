@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8">
+<style>.tw-tower {display:flex; flex-wrap:wrap} article {width:140px} iframe {display:block}</style></head>
+<body>
+<div class="side-nav-section" role="group" aria-label="Followed Channels">
+  <div class="tw-transition-group" id="side">
+    <div id="ze"><div class="side-nav-card"><a class="side-nav-card__link" href="/zeta">
+      <p data-a-target="side-nav-title">Zeta</p>
+      <div data-a-target="side-nav-live-status"><div>
+        <div class="tw-channel-status-indicator" id="dot"></div><p id="liveSide">Live</p>
+        <div><span id="sideN" aria-hidden="true">6.2K</span><p id="sideAlt">6.2K viewers</p></div>
+      </div></div></a></div></div>
+    <div id="ae"><div class="side-nav-card"><a class="side-nav-card__link" href="/alpha">
+      <p data-a-target="side-nav-title">Alpha</p>
+      <div class="side-nav-card__live-status"><span id="sidenum">1 123</span><span id="liveRu">В эфире</span></div>
+    </a></div></div>
+  </div>
+</div>
+<main>
+  <div class="directory-header-new__info">
+    <p title="Зрителей: 14 112" id="header">Зрителей: <strong>14 112</strong></p>
+    <p id="followers" title="4.3M Followers"><strong>4.3M</strong> Followers</p>
+  </div>
+  <button id="browse-sort-drop-down" role="combobox" aria-controls="browse-sort-drop-down-list">
+    <div>Аудитория (по убыв.)</div><div>⌄</div>
+  </button>
+  <ul id="browse-sort-drop-down-list" role="listbox">
+    <li id="vw1" role="option">Viewers (High to Low)</li>
+    <li id="vw2" role="option">Аудитория (по возр.)</li>
+    <li id="rec" role="option">Рекомендовано для вас</li>
+    <li id="recent" role="option">Время обновления</li>
+  </ul>
+  <select name="sort">
+    <option value="viewers" selected>Viewers</option>
+    <option value="recommended">Recommended</option>
+  </select>
+  <div class="tw-tower" id="streams">
+    <div id="z" style="order:0"><article><a data-a-target="preview-card-channel-link" href="/zeta"><h4 id="title">500 viewers</h4></a>
+      <a data-a-target="preview-card-image-link" href="/zeta"><div>
+        <div class="tw-channel-status-text-indicator" id="live">LIVE</div>
+        <div class="tw-media-card-stat" id="count">1,5 тыс. зрителей</div>
+      </div></a></article></div>
+    <div id="ad" style="order:1">Sponsored</div>
+    <div id="b" style="order:2"><article><a data-a-target="preview-card-channel-link" href="/beta">Beta</a>
+      <div class="tw-media-card-stat" id="one">1 viewer</div></article></div>
+    <div id="a" style="order:3"><article><a data-a-target="preview-card-channel-link" href="/alpha">Alpha</a>
+      <div class="tw-media-card-stat" id="foreign">2.345 Zuschauer</div></article></div>
+    <div id="more" style="order:4">Load more</div>
+  </div>
+  <div id="games" class="tw-tower">
+    <div id="g2"><div class="game-card"><h2>Игра 10</h2><p class="game-card__ellipsis"><a id="gameN" href="/directory/category/ten">5K viewers</a></p></div></div>
+    <div id="g1"><div class="game-card"><h2>Игра 2</h2><p class="game-card__ellipsis"><a id="ruN" href="/directory/category/two">3 зрителя</a></p></div></div>
+  </div>
+  <div class="search-results">
+    <div class="search-result-card"><h3 id="title2">101 зритель</h3><span id="searchN">100 watching now</span><p id="subs">42 subscribers</p></div>
+  </div>
+  <div class="carousel-metadata"><p id="carouselN">7K viewers</p><p id="category">Cyberpunk 2077</p></div>
+  <div id="channel"><div role="presentation" id="person"><svg id="personIcon" width="18" height="18"></svg></div><strong data-a-target="animated-channel-viewers-count" id="channelN">13,001</strong><p id="channelAlt">13,001 viewers</p><time id="time">02:45:00</time></div>
+  <div data-a-target="category-card"><span id="categoryStat" data-a-target="viewer-count">25K viewers</span></div>
+  <div class="tw-media-card-stat" id="plays">321K views</div>
+  <div class="tw-media-card-stat" id="dur">12:34</div>
+  <div class="tw-stat"><div data-a-target="tw-stat-value" id="misc">5,111</div></div>
+  <div data-a-target="viewer-count" id="widget">9.1万</div>
+  <div role="tooltip" id="mixed" aria-label="LIVE · 1,200 viewers · 04:32">LIVE · 1,200 viewers · 04:32</div>
+  <div id="chat" role="log"><p class="chat-line__message">101 зритель</p></div>
+  <div id="tag" class="tw-tag">247</div>
+  <div id="hover"></div>
+  <div data-a-target="nav-search-item">
+    <span id="suggest" aria-label="6 599 зрителей">6 599</span>
+    <span id="suggestF" aria-label="45 followers">45</span>
+  </div>
+  <div class="online-side-nav-channel-tooltip__body"><span class="online-side-nav-channel-tooltip__text" id="tip"></span></div>
+  <div class="tw-tower" id="vod">
+    <article id="v1"><a href="/videos/234">Archive</a><a href="/ze">Ze</a><div class="tw-media-card-stat">30 views</div></article>
+    <article id="v2"><a href="/videos/235">Archive</a><a href="/ae">Ae</a><div class="tw-media-card-stat">25 views</div></article>
+  </div>
+  <iframe src="https://player.twitch.tv/?channel=test"></iframe>
+</main>
+</body></html>
