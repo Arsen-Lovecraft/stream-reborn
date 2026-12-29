@@ -1,69 +1,70 @@
-![twitch reborn — Люди важнее цифр](docs/images/banner.jpg)
+<p align="center">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a>
+</p>
+
+![twitch reborn — People matter more than numbers](docs/images/banner-en.jpg)
 
 <p align="center">
-  <a href="https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest/download/twitch-reborn.zip"><img src="docs/images/download-ru.svg" alt="Скачать twitch-reborn.zip" width="246" height="46"></a>
+  <a href="https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest/download/twitch-reborn.zip"><img src="docs/images/download-en.svg" alt="Download twitch-reborn.zip" width="246" height="46"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest">Последний релиз</a> ·
-  <a href="#установка">Установка</a> ·
-  <a href="README.en.md">English</a> ·
-  <a href="https://github.com/Arsen-Lovecraft/twitch-reborn/issues/new/choose">Сообщить об ошибке</a>
+  <a href="https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest">Latest release</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="LICENSE">MIT license</a> ·
+  <a href="https://github.com/Arsen-Lovecraft/twitch-reborn/issues/new/choose">Report a bug</a>
 </p>
 
-**twitch reborn** скрывает число зрителей отдельных стримов в Chrome. Когда открываешь каталог Twitch, легче выбрать эфир по названию, игре или превью. Канал с двенадцатью зрителями может оказаться первым в списке.
+**twitch reborn** is a Chrome extension that hides live viewer counts on Twitch. Pick a stream by its title, game or preview. Sort by channel name or shuffle the list to give a small channel a chance to appear first.
 
-![Слева каналы с числом зрителей. Справа те же каналы по алфавиту с меткой LIVE](docs/images/sidebar-ru.png)
+![The same channels before and after the extension sorts live channels by name and replaces counts with LIVE](docs/images/sidebar-en.png)
 
-*Снимки одной тестовой панели в Chrome. Каналы и цифры вымышлены. Справа включены обе функции расширения.*
+*The same test sidebar in Chrome with both switches off and on. Channel names and viewer counts are fictional.*
 
-## Установка
+## Installation
 
-Нужен **Google Chrome 133 или новее** на компьютере. Сборка уже готова.
+You’ll need **Chrome 133 or later on desktop**. The download is ready to use.
 
-1. [Скачай **twitch-reborn.zip**](https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest/download/twitch-reborn.zip) и распакуй в постоянную папку. Внутри должен лежать `manifest.json`.
-2. Введи `chrome://extensions` в адресную строку Chrome и включи **Режим разработчика**.
-3. Нажми **Загрузить распакованное расширение** и выбери папку с `manifest.json`.
-4. Обнови открытые вкладки Twitch. В меню расширений Chrome закрепи красный значок **TR**.
+1. [Download **twitch-reborn.zip**](https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest/download/twitch-reborn.zip). Extract it into a folder you can leave in place.
+2. Type `chrome://extensions` in the address bar and enable **Developer mode**.
+3. Click **Load unpacked** and select the folder containing `manifest.json`.
+4. Refresh your Twitch tabs. Pin the red **TR** icon in Chrome’s extensions menu.
 
-Если скачал **Source code (zip)**, выбери вложенную папку `extension`. Chrome читает файлы из выбранной папки, поэтому оставь её на месте.
+If you downloaded **Source code (zip)**, select the `extension` subfolder.
 
-## Что изменится на Twitch
+## What changes
 
-<img src="docs/images/popup-ru.png" align="right" width="300" alt="Настройки twitch reborn на русском языке">
+<img src="docs/images/popup-en.png" align="right" width="300" alt="English settings for twitch reborn">
 
-**Счётчики.** В карточках, боковой панели и на странице канала исчезает число зрителей. Видны статус LIVE, время эфира, фолловеры, просмотры записей и суммарный онлайн категории.
+**Viewer counts.** Individual stream counts disappear from cards, the sidebar and channel pages. LIVE, uptime, follower counts, recorded video views and category totals stay visible.
 
-**Порядок.** По умолчанию каналы идут по алфавиту. Кнопка **Перемешать** задаёт стабильный случайный порядок. В каждой группе слева сначала идут активные эфиры, затем офлайн-каналы.
+**Sorting.** Channels start in **A–Z** order. Choose **Shuffle** for a random order that stays stable as counts change. Live channels come first within each sidebar group.
 
-**Управление.** Нажми **TR**. Скрытие чисел и сортировку можно переключать отдельно. Например, оставь привычный порядок Twitch и убери только счётчики. Верхний выключатель возвращает исходный интерфейс. Кнопка **English** меняет язык меню.
+**Controls.** Open **TR** to change either setting independently. You can hide counts and keep Twitch’s usual order. The top switch restores the original interface.
 
-**Превью.** Расширение помогает браузеру загрузить изображения за пару экранов до появления карточек. Это может увеличить расход трафика.
+**Language.** The menu opens in English unless Chrome is in Russian. Your language choice in **TR** overrides this default.
+
+**Previews.** Chrome gets a head start on nearby thumbnails as you scroll. Loading ahead may use additional bandwidth.
 
 <br clear="right">
 
-<details>
-<summary>Лозунг проекта · есть мат</summary>
+## Updates and support
 
-> Люблю твич, но заебали все ботоводные шалавы!
+To update, extract the [latest release](https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest) into the same folder, click **Reload** in `chrome://extensions` and refresh Twitch. If you remove the extension, refresh any existing tabs.
 
-</details>
+If a count slips through, [open an issue](https://github.com/Arsen-Lovecraft/twitch-reborn/issues/new/choose) with your browser version, Twitch language and the page type. Crop out any personal information.
 
-## Обновление и помощь
+[Chrome installation guide](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked) · [Build and tests](docs/DEVELOPMENT.md) · [Privacy](PRIVACY.md#english)
 
-- **Обновить** — распакуй [новую версию](https://github.com/Arsen-Lovecraft/twitch-reborn/releases/latest) в прежнюю папку, нажми значок перезагрузки на карточке расширения в `chrome://extensions` и обнови Twitch.
-- **Вернуть обычный вид** — выключи расширение в меню **TR**. После удаления через Chrome обнови вкладки.
-- **Счётчик остался виден** — [сообщи, где он появился](https://github.com/Arsen-Lovecraft/twitch-reborn/issues/new/choose). Укажи язык Twitch и версию Chrome. Перед отправкой скриншота скрой личные данные.
+[MIT license](LICENSE) · Free to use, modify and redistribute, including commercially. Keep the copyright and license notices with copies or substantial portions of the work.
 
-[Инструкция Chrome](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked) · [Сборка и тесты](docs/DEVELOPMENT.md) · [Что хранится в браузере](PRIVACY.md)
+Independent project. Twitch Interactive, Inc. does not sponsor or endorse this extension.
 
-Независимый проект. Twitch не участвует в разработке и не выпускает это расширение. Название и знак Twitch принадлежат Twitch Interactive, Inc.
+## How it works
 
-## Как работает расширение
+1. [CSS](extension/content.css) hides known counters at document start. [Scoped checks](extension/counts.js) handle labels in stream metadata. A [MutationObserver](extension/content.js) handles new elements during navigation and scrolling.
+2. [Local sorting](extension/sorting.js) reorders loaded cards within each group. It uses channel logins and category names for alphabetical order, or a deterministic hash of those names for shuffle.
+3. [IntersectionObserver](extension/images.js) tracks roughly two screens below and one above the viewport. It can only prioritize images once Twitch provides the URLs.
+4. The `storage` permission saves [settings](extension/settings.js) locally in your browser profile. Page access is restricted to `https://*.twitch.tv/*`. The extension has no backend, telemetry or Twitch account API access.
 
-1. **Скрытие.** На HTTPS-страницах и во фреймах Twitch [CSS](extension/content.css) скрывает известные счётчики с начала загрузки. [Скрипт](extension/counts.js) проверяет подписи в блоках статистики. [MutationObserver](extension/content.js) обрабатывает новые элементы при переходах и прокрутке.
-2. **Сортировка.** [Скрипт сортировки](extension/sorting.js) меняет порядок загруженных карточек внутри каждой группы. Для алфавита используются логины и названия категорий, для перемешивания — стабильное значение, вычисленное из имени. Изменение онлайна не переставляет каналы.
-3. **Изображения.** [IntersectionObserver](extension/images.js) следит за областью примерно на два экрана вниз и один вверх. Браузер получает подсказку о приоритете, когда Twitch уже предоставил адрес изображения.
-4. **Настройки.** Разрешение `storage` позволяет [сохранить переключатели](extension/settings.js), язык и выбранный порядок в профиле Chrome. Доступ к страницам ограничен `https://*.twitch.tv/*`. У расширения нет сервера, аналитики или доступа к API аккаунта.
-
-Twitch определяет, какие каналы попадут в выдачу. Расширение не выявляет ботов и не меняет серверные рекомендации. Оно работает с доступными элементами страницы, поэтому цифры внутри самого видео, сторонних виджетов и новых вариантов интерфейса могут остаться видны.
+Twitch decides which results to send. The extension cannot detect viewbots or change server recommendations. Numbers embedded in video, third-party widgets or unfamiliar layouts may remain visible.

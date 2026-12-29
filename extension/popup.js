@@ -45,7 +45,9 @@ document.addEventListener('change', event => {
   const data = input.name === 'order' ? {order:input.value} : {[input.id]:input.checked};
   chrome.storage.local.set(data).catch(error);
 });
-chrome.storage.local.get({language:'ru'}).then(({language}) => {
-  translate(language === 'en' ? 'en' : 'ru');
+const defaultLanguage = chrome.i18n.getUILanguage().split('-')[0] === 'ru' ? 'ru' : 'en';
+translate(defaultLanguage);
+chrome.storage.local.get('language').then(({language}) => {
+  if (language === 'ru' || language === 'en') translate(language);
   return followQuietSettings(paint);
 }).catch(error);

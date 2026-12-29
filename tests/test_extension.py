@@ -41,8 +41,20 @@ def settle(p):
     p.evaluate('()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r(true))))')
 
 
+def check_language(popup, lang):
+    manifest = popup.evaluate('chrome.runtime.getManifest()')
+    check(popup.locator('html').get_attribute('lang') == lang, 'first launch language')
+    check(manifest['action']['default_title'].endswith(popup.locator('#motto').text_content()), 'localized title')
+    check(manifest['description'].startswith('Скрывает' if lang == 'ru' else 'Hide viewer'), 'localized description')
+    check(popup.evaluate("chrome.storage.local.get('language')") == {}, 'no implicit language override')
+
+
 def main():
-    with chrome() as (ctx, popup):
+    for locale in ('en-US', 'fr-FR'):
+        with chrome(locale) as (_, popup):
+            check_language(popup, 'en')
+    with chrome('ru-RU') as (ctx, popup):
+        check_language(popup, 'ru')
         errors = []
         ctx.on('weberror', lambda err: errors.append(str(err.error)))
         ctx.route('https://**/*', fixture)

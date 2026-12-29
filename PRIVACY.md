@@ -1,6 +1,6 @@
 # Данные и разрешения
 
-[Русский README](README.md) · [English](#english)
+[Русский README](README.ru.md) · [English](#english)
 
 **Где работает.** Chrome запускает расширение на HTTPS-страницах Twitch и во встроенных фреймах Twitch. Скрипты читают и меняют разметку страницы, чтобы скрывать счётчики, переставлять карточки и управлять приоритетом превью. При просмотре плеера на другом сайте скрипт работает внутри фрейма Twitch.
 
@@ -13,6 +13,8 @@
 [Манифест](extension/manifest.json) · [Настройки](extension/settings.js) · [Загрузка изображений](extension/images.js)
 
 ## English
+
+[English README](README.md) · [Manifest](extension/manifest.json) · [Settings](extension/settings.js) · [Image loading](extension/images.js)
 
 The extension reads and modifies the DOM of HTTPS Twitch pages and Twitch frames to hide counts, sort cards and prioritize thumbnails. On a third-party page containing an embedded player it runs inside the Twitch frame.
 

@@ -1,4 +1,4 @@
-"""Reproducible, runtime-only ZIP with the manifest at archive root."""
+"""Reproducible extension ZIP with the manifest and MIT license at archive root."""
 from pathlib import Path
 import json
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
@@ -14,17 +14,20 @@ files = ['manifest.json', *manifest['icons'].values(), manifest['action']['defau
 for script in manifest['content_scripts']:
     assert script['matches'] == ['https://*.twitch.tv/*'] and script['all_frames']
     files.extend(script['css'] + script['js'])
-assert set(files) == {path.name for path in src.iterdir() if path.is_file()}
+files.extend(f'_locales/{lang}/messages.json' for lang in ('en', 'ru'))
+assert set(files) == {p.relative_to(src).as_posix() for p in src.rglob('*') if p.is_file()}
+entries = {name: src / name for name in files}
+entries['LICENSE'] = base / 'LICENSE'
 
 with ZipFile(archive, 'w') as bundle:
-    for name in sorted(files):
+    for name, path in sorted(entries.items()):
         info = ZipInfo(name)
         info.external_attr = 0o644 << 16
-        bundle.writestr(info, (src/name).read_bytes(), compress_type=ZIP_DEFLATED)
+        bundle.writestr(info, path.read_bytes(), compress_type=ZIP_DEFLATED)
 
 with ZipFile(archive) as check:
     assert check.testzip() is None
-    assert len(files) == len(set(files)) == len(check.namelist())
-    assert all(check.read(name) == (src/name).read_bytes() for name in files)
+    assert len(files) + 1 == len(entries) == len(check.namelist())
+    assert all(check.read(name) == path.read_bytes() for name, path in entries.items())
 
-print(f'{archive.name} verified: {len(files)} files, {archive.stat().st_size} bytes')
+print(f'{archive.name} verified: {len(entries)} files, {archive.stat().st_size} bytes')

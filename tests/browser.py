@@ -1,5 +1,6 @@
 """Support for a disposable headless Chrome instance. No real profile or debug port."""
 import contextlib
+import json
 import os
 import pathlib
 import tempfile
@@ -16,12 +17,16 @@ tempfile.tempdir = str(TMP)
 @contextlib.contextmanager
 def chrome(locale='en-US', mobile=False):
     with sync_playwright() as pw, tempfile.TemporaryDirectory(dir=TMP, ignore_cleanup_errors=True) as profile:
+        # Playwright emulates the page locale. Chrome reads the manifest locale at startup.
+        ui_lang = locale.split('-')[0]
+        pathlib.Path(profile, 'Local State').write_text(
+            json.dumps({'intl': {'app_locale': ui_lang}}), encoding='utf-8')
         device = dict(pw.devices['Pixel 7']) if mobile else {'viewport': {'width': 1600, 'height': 940}}
         device.pop('default_browser_type', None)
         ctx = pw.chromium.launch_persistent_context(
             profile, channel='chrome', headless=True, locale=locale, **device,
             ignore_default_args=['--disable-extensions'],
-            args=['--enable-unsafe-extension-debugging', '--mute-audio', '--no-first-run'])
+            args=['--enable-unsafe-extension-debugging', '--mute-audio', '--no-first-run', '--lang='+ui_lang])
         try:
             client = ctx.browser.new_browser_cdp_session()
             extension = client.send('Extensions.loadUnpacked', {'path': str(EXT)})
